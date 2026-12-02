@@ -1,0 +1,83 @@
+<!doctype html>
+<meta charset=utf-8>
+<title>muted attribute matrix</title>
+<!-- Scenarios for how the muted content attribute affects the muted state. Results go to
+     window.__results ({name: {muted, paused, attr, note}}); window.__autoDone is true when the
+     scenarios that need no user activation are done. Clicking #go runs the user-activated ones
+     (window.__goDone). -->
+<div id=parsed>
+<audio id=s1 muted src=tone.wav></audio>
+<audio id=s2 src=tone.wav muted></audio>
+<audio id=s8 muted src=tone.wav></audio>
+<audio id=s9 muted src=tone.wav></audio>
+<audio id=s12 autoplay muted src=tone.wav></audio>
+<audio id=s7 src=tone.wav></audio>
+</div>
+<button id=go>play</button>
+<script>
+const R = window.__results = {};
+const snap = (el, note) => ({muted: el.muted, paused: el.paused, attr: el.hasAttribute('muted'), ct: Math.round(el.currentTime * 10) / 10, note});
+const tick = ms => new Promise(r => setTimeout(r, ms));
+const make = () => { const a = document.createElement('audio'); return a; };
+
+(async () => {
+  R.s1_markup_muted_first = snap(s1);
+  R.s2_markup_src_first = snap(s2);
+
+  const d = document.createElement('div');
+  d.innerHTML = '<audio muted></audio>';
+  R.s3_detached_innerHTML = snap(d.firstChild);
+
+  let a = make(); a.setAttribute('muted', ''); document.body.append(a);
+  R.s4_set_then_append = snap(a);
+
+  a = make(); document.body.append(a); a.setAttribute('muted', '');
+  R.s5_append_then_set = snap(a);
+
+  a = make(); a.src = 'tone.wav'; a.setAttribute('muted', '');
+  R.s6a_detached_src_then_set_sync = snap(a);
+  await tick(50);
+  R.s6a_detached_src_then_set_later = snap(a);
+
+  a = make(); a.src = 'tone.wav'; await tick(50); a.setAttribute('muted', '');
+  R.s6b_detached_loaded_then_set = snap(a);
+
+  s8.removeAttribute('muted');
+  R.s8_parsed_remove = snap(s8);
+
+  R.s9_clone = snap(s9.cloneNode(true));
+  a = make(); a.setAttribute('muted', ''); document.body.append(a);
+  R.s9b_clone_of_script_set = snap(a.cloneNode(true));
+
+  a = make(); a.defaultMuted = true; document.body.append(a);
+  R.s10_defaultMuted_then_append = snap(a);
+
+  a = make(); a.setAttribute('muted', ''); a.src = 'tone.wav';
+  const s11 = a;
+  let s11err = null;
+  const p = a.play().catch(e => { s11err = e.name; });
+  R.s11_play_before_load_sync = snap(a);
+
+  a = make(); a.src = 'tone.wav'; document.body.append(a); a.muted = false; a.setAttribute('muted', '');
+  R.s13_script_unmuted_then_set = snap(a);
+
+  await tick(1500);
+  R.s11_play_before_load = snap(s11, s11err);
+  R.s12_autoplay_muted = snap(s12);
+  s12.removeAttribute('muted');
+  await tick(800);
+  R.s12_autoplay_then_remove = snap(s12);
+  window.__autoDone = true;
+})();
+
+go.onclick = async () => {
+  // mirlo: an already-connected element; add the attribute, then play() from the user's click.
+  s7.setAttribute('muted', '');
+  s7.playsInline = true;
+  let err = null;
+  await s7.play().catch(e => { err = e.name; });
+  await tick(800);
+  R.s7_connected_set_then_play = snap(s7, err);
+  window.__goDone = true;
+};
+</script>

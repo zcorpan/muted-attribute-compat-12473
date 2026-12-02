@@ -1,0 +1,40 @@
+nightly-off Firefox 163.0a1 (20261201213352), Safe Browsing on after 50s
+== nightly-off (Firefox 163.0a1, 20261201213352)  load sound=False clicks=[{"what": "button", "how": "actions", "sound": true, "blocked": false}]
+  ok  s1_markup_muted_first: muted=True (want True) paused=True ct=0 
+  ok  s2_markup_src_first: muted=True (want True) paused=True ct=0 
+  ok  s3_detached_innerHTML: muted=True (want True) paused=True ct=0 
+  ok  s4_set_then_append: muted=False (want False) paused=True ct=0 
+  ok  s5_append_then_set: muted=False (want False) paused=True ct=0 
+  ok  s6a_detached_src_then_set_sync: muted=False (want False) paused=True ct=0 
+  ok  s6a_detached_src_then_set_later: muted=False (want False) paused=True ct=0 
+  ok  s6b_detached_loaded_then_set: muted=False (want False) paused=True ct=0 
+  ok  s8_parsed_remove: muted=True (want True) paused=True ct=0 
+  ok  s9_clone: muted=True (want True) paused=True ct=0 
+  ok  s9b_clone_of_script_set: muted=True (want True) paused=True ct=0 
+  ok  s10_defaultMuted_then_append: muted=False (want False) paused=True ct=0 
+  ok  s11_play_before_load_sync: muted=False (want False) paused=True ct=0 
+  ok  s11_play_before_load: muted=False (want False) paused=True ct=0 NotAllowedError
+  ok  s13_script_unmuted_then_set: muted=False (want False) paused=True ct=0 
+  ok  s12_autoplay_muted: muted=True (want True) paused=False ct=1.5 
+  ok  s12_autoplay_then_remove: muted=True (want True) paused=False ct=2.3 
+  ok  s7_connected_set_then_play: muted=False (want False) paused=False ct=0.6 
+nightly-on Firefox 163.0a1 (20261201213352), Safe Browsing on after 10s
+== nightly-on (Firefox 163.0a1, 20261201213352)  load sound=True clicks=[{"what": "button", "how": "actions", "sound": true, "blocked": false}]
+  ok  s1_markup_muted_first: muted=True (want True) paused=True ct=0 
+  ok  s2_markup_src_first: muted=True (want True) paused=True ct=0 
+  ok  s3_detached_innerHTML: muted=True (want True) paused=True ct=0 
+  ok  s4_set_then_append: muted=True (want True) paused=True ct=0 
+  ok  s5_append_then_set: muted=True (want True) paused=True ct=0 
+  ok  s6a_detached_src_then_set_sync: muted=True (want True) paused=True ct=0 
+  ok  s6a_detached_src_then_set_later: muted=True (want True) paused=True ct=0 
+  ok  s6b_detached_loaded_then_set: muted=True (want True) paused=True ct=0 
+  ok  s8_parsed_remove: muted=False (want False) paused=True ct=0 
+  ok  s9_clone: muted=True (want True) paused=True ct=0 
+  ok  s9b_clone_of_script_set: muted=True (want True) paused=True ct=0 
+  ok  s10_defaultMuted_then_append: muted=True (want True) paused=True ct=0 
+  ok  s11_play_before_load_sync: muted=True (want True) paused=False ct=0 
+  ok  s11_play_before_load: muted=True (want True) paused=False ct=1.5 
+  ok  s13_script_unmuted_then_set: muted=False (want False) paused=True ct=0 
+  ok  s12_autoplay_muted: muted=True (want True) paused=False ct=1.5 
+  ok  s12_autoplay_then_remove: muted=False (want False) paused=False ct=2.3 
+  ok  s7_connected_set_then_play: muted=True (want True) paused=False ct=0.8 

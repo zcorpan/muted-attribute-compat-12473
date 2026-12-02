@@ -1,0 +1,80 @@
+diff --git a/dom/media/mediaelement/HTMLMediaElement.cpp b/dom/media/mediaelement/HTMLMediaElement.cpp
+index 185276bd43e7..761814c385b4 100644
+--- a/dom/media/mediaelement/HTMLMediaElement.cpp
++++ b/dom/media/mediaelement/HTMLMediaElement.cpp
+@@ -3020,0 +3021,3 @@ void HTMLMediaElement::SelectResource(
++  // Mode "once": first step after the stable state.
++  ResolveMutedStateFromAttr();
++
+@@ -5210,0 +5214,3 @@ already_AddRefed<Promise> HTMLMediaElement::Play(ErrorResult& aRv) {
++  // Mode "once": before the allowed-to-play check.
++  ResolveMutedStateFromAttr();
++
+@@ -5709,0 +5716,23 @@ bool HTMLMediaElement::ParseAttribute(int32_t aNamespaceID, nsAtom* aAttribute,
++// static
++int32_t HTMLMediaElement::MutedMode() {
++  int32_t mode = StaticPrefs::dom_media_muted_state_mode();
++  if (mode < 0) {
++    return StaticPrefs::dom_media_muted_state_enabled() ? kMutedModeNightly
++                                                        : kMutedModeRelease;
++  }
++  return mode;
++}
++
++void HTMLMediaElement::ResolveMutedStateFromAttr() {
++  // Mode "once": while the muted state is "initial" (Default), resolve it from
++  // the muted content attribute. Afterwards the attribute has no effect. No
++  // volumechange event is fired.
++  if (MutedMode() != kMutedModeOnce || mMutedState != MutedState::Default) {
++    return;
++  }
++  bool attr = HasAttr(nsGkAtoms::muted);
++  mMutedState = attr ? MutedState::True : MutedState::False;
++  SetMutedInternal(attr ? (mMuted | MUTED_BY_CONTENT)
++                        : (mMuted & ~MUTED_BY_CONTENT));
++}
++
+@@ -5717,0 +5747,3 @@ void HTMLMediaElement::DoneCreatingElement() {
++    if (MutedMode() == kMutedModeOnce) {
++      mMutedState = MutedState::True;
++    }
+@@ -5793 +5825 @@ void HTMLMediaElement::AfterSetAttr(int32_t aNameSpaceID, nsAtom* aName,
+-        if (StaticPrefs::dom_media_muted_state_enabled()) {
++        if (MutedMode() == kMutedModeNightly) {
+@@ -5845,0 +5878,3 @@ nsresult HTMLMediaElement::BindToTree(BindContext& aContext, nsINode& aParent) {
++    // Mode "once": post-connection.
++    ResolveMutedStateFromAttr();
++
+@@ -7851,0 +7887,3 @@ nsresult HTMLMediaElement::CopyInnerTo(Element* aDest) {
++    if (MutedMode() == kMutedModeOnce) {
++      dest->mMutedState = MutedState::True;
++    }
+diff --git a/dom/media/mediaelement/HTMLMediaElement.h b/dom/media/mediaelement/HTMLMediaElement.h
+index 25f039d83b22..f5aa53386032 100644
+--- a/dom/media/mediaelement/HTMLMediaElement.h
++++ b/dom/media/mediaelement/HTMLMediaElement.h
+@@ -1643,0 +1644,8 @@ class HTMLMediaElement : public nsGenericHTMLElement,
++  // Prototype models for the muted content attribute (whatwg/html#12473),
++  // selected by dom.media.muted-state.mode.
++  static constexpr int32_t kMutedModeRelease = 0;
++  static constexpr int32_t kMutedModeNightly = 1;
++  static constexpr int32_t kMutedModeOnce = 3;
++  static int32_t MutedMode();
++  void ResolveMutedStateFromAttr();
++
+diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
+index 05be0d51f32f..c1fe4047771d 100644
+--- a/modules/libpref/init/StaticPrefList.yaml
++++ b/modules/libpref/init/StaticPrefList.yaml
+@@ -4087,0 +4088,11 @@
++# Prototype switch between models for how the muted content attribute affects
++# the muted state (whatwg/html#12473). -1: follow dom.media.muted-state.enabled
++# (true: 1, false: 0). 0: parser and clone only (release). 1: live fallback
++# while the muted state is "default" (nightly). 3: resolve the muted state from
++# the content attribute once, at the parser and clone hooks (true only), on
++# connection, in resource selection after the stable state, and in play().
++- name: dom.media.muted-state.mode
++  type: int32_t
++  value: -1
++  mirror: always
++

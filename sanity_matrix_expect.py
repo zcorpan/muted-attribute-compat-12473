@@ -1,0 +1,21 @@
+# Expected muted IDL value per scenario: (release = mode 0, nightly = mode 1, once = mode 3).
+EXPECT = {
+    's1_markup_muted_first': (True, True, True),
+    's2_markup_src_first': (True, True, True),
+    's3_detached_innerHTML': (True, True, True),
+    's4_set_then_append': (False, True, True),
+    's5_append_then_set': (False, True, False),
+    's6a_detached_src_then_set_sync': (False, True, False),
+    's6a_detached_src_then_set_later': (False, True, True),
+    's6b_detached_loaded_then_set': (False, True, False),
+    's8_parsed_remove': (True, False, True),
+    's9_clone': (True, True, True),
+    's9b_clone_of_script_set': (True, True, True),
+    's10_defaultMuted_then_append': (False, True, True),
+    's11_play_before_load_sync': (False, True, True),
+    's11_play_before_load': (False, True, True),
+    's13_script_unmuted_then_set': (False, False, False),
+    's12_autoplay_muted': (True, True, True),
+    's12_autoplay_then_remove': (True, False, True),
+    's7_connected_set_then_play': (False, True, False),
+}
