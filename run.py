@@ -57,8 +57,12 @@ def slot(n):
             visits = {}
             for name, setup in order:
                 rec = sessions[setup].visit(r['page'], wait=3000)
+                if rec.get('fatal'):
+                    # The browser died mid-visit; the session restarts on the next visit. Retry once.
+                    rec = sessions[setup].visit(r['page'], wait=3000)
                 visits[name] = harness.scrub_record(rec)
-            line = {'idx': r['idx'], 'page': r['page'], 'rank': r.get('rank'), 'stratum': r.get('stratum'),
+            builds_now = {s: f'{x.version} ({x.build})' for s, x in sessions.items()}
+            line = {'idx': r['idx'], 'builds': builds_now, 'page': r['page'], 'rank': r.get('rank'), 'stratum': r.get('stratum'),
                     'order': [name for name, _ in order], 'visits': visits}
             with lock:
                 with open(out_path, 'a') as f:

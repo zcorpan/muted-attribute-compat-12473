@@ -32,6 +32,7 @@ LOCKED = re.compile(r'^(security\.sandbox\.|browser\.safebrowsing\.|network\.trr
 LISTS = os.path.join(tempfile.mkdtemp(prefix='httparchive-fx-lists-'), 'safebrowsing')
 atexit.register(shutil.rmtree, os.path.dirname(LISTS), ignore_errors=True)
 VISIT_SECONDS = 90
+DEAD = re.compile(r'without establishing a connection|session does not exist|Failed to decode response from marionette|Browsing context has been discarded|Connection refused')
 
 
 def check_setup(prefs):
@@ -100,6 +101,10 @@ class Session:
         self.proc.stdin.write(json.dumps({'url': url, 'shot': shot, 'wait': wait}) + '\n')
         self.proc.stdin.flush()
         rec = self.read(VISIT_SECONDS)
+        if rec and rec.get('fatal'):
+            self.kill()
+            self.proc = None
+            return rec
         if rec is None:
             self.kill()
             self.proc = None
@@ -309,6 +314,9 @@ def worker(c):
                 change.steps(driver, rec, c)
         except Exception as e:
             rec['error'] = harness.clip(harness.scrub((str(e).splitlines() or [type(e).__name__])[0]), 300)
+            if DEAD.search(str(e)):
+                # The browser is gone (crashed, quit, or replaced by an update): exit so the session restarts.
+                rec['fatal'] = True
         rec['pageErrors'] = errors[:10]
         rec['console'] = list(console)
         if prefix:
@@ -322,6 +330,8 @@ def worker(c):
         except Exception:
             pass
         print(json.dumps(rec), file=out, flush=True)
+        if rec.get('fatal'):
+            return
     driver.quit()
 
 
