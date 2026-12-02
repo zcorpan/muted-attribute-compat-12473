@@ -1117,7 +1117,7 @@ idx,stratum,rating,reason
 1115,top1M-1000000-desktop,no visible change,no attribute change the option treats differently (detection)
 1116,top1M-1000000-desktop,no visible change,no attribute change the option treats differently (detection)
 1117,top1M-1000000-desktop,no visible change,no attribute change the option treats differently (detection)
-1118,top1M-1000000-desktop,broken,testimonial video in a carousel plays silently after the user presses play; no mute control on the tile (out/review/1118.png)
+1118,top1M-1000000-desktop,broken,testimonial video in a carousel plays silently after the user presses play; no mute control on the tile (out/evidence/1118.json)
 1119,top1M-1000000-desktop,no visible change,no attribute change the option treats differently (detection)
 1120,top1M-1000000-desktop,no visible change,no attribute change the option treats differently (detection)
 1121,top1M-1000000-desktop,no visible change,no attribute change the option treats differently (detection)
