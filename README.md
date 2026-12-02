@@ -9,10 +9,10 @@
 | 0 release | The parser (after appending a token's attributes) and cloning set the muted state from the attribute. Chrome and Firefox release. | unmuted | no effect | no effect | A, A2 |
 | 1 nightly | Live fallback while the muted state is "default" (spec `main`, Firefox Nightly). | muted | mutes | unmutes, without the autoplay check | m1 |
 | 3 once | Resolve the state from the attribute once, at the first of: parser or clone (attribute present), connection, resource selection after the stable state, `play()` before the allowed-to-play check. Refined #12473; close to WebKit. | muted | no effect once resolved | no effect | m3 |
-| 2 connect | #12473 as written: resolves when `src` is appended, which the parser can do before it appends `muted`. | muted | no effect once resolved | no effect | Common Crawl count only |
+| 2 connect | #12473 as written (43d7b65c): resolves on connection and in resource selection after the stable state. Mode 3 without the parser, clone and `play()` hooks. | muted | no effect once resolved | no effect | not run |
 | 4/5 always | Any add sets the state to true (5: and removal sets false), overriding a script-set `.muted`. | muted | mutes, even after `.muted = false` | 5: unmutes | not run |
 
-A and A2 load each page in mode 0 twice; their differences are page noise. Mode 2 is mode 3 with an attribute-order bug: `<video src=… muted autoplay>` (src before muted, no `<source>`) ends up unmuted, and autoplay is then blocked. 351 of 255,716 Common Crawl pages (0.14%) have that markup with `autoplay` (`crawl/cc_markup.json`), so it was dropped. Modes 4 and 5 mute mirlo just like mode 1 and additionally override script's choice, so they can only break more than mode 1; not run.
+A and A2 load each page in mode 0 twice; their differences are page noise. Mode 2 differs from mode 3 only where an element with the attribute is parsed or cloned and the attribute is removed before insertion (mode 2 unmutes; modes 0 and 3 don't), or is played before it's connected or loading (mode 2 checks autoplay as unmuted). It wasn't run separately. An earlier reading of #12473 had it resolve when the parser appends `src`, before `muted`; the PR's resolve step runs after the stable state, so markup attribute order doesn't matter. The Common Crawl count below was made for that reading. Modes 4 and 5 mute mirlo just like mode 1 and additionally override script's choice, so they can only break more than mode 1; not run.
 
 ## Summary
 
@@ -39,7 +39,7 @@ So mode 0 and mode 3 both fix the compat issue. Mode 3 keeps the behavior the in
   - 0 release: the attribute counts only when the parser creates the element or when cloning (Chrome and Firefox release).
   - 1 nightly: live fallback while the muted state is "default" (spec `main`, Firefox Nightly).
   - 3 once: resolve the muted state from the attribute once, at the parser and clone hooks, on connection, in resource selection after the stable state, and in `play()` (close to WebKit).
-  - Not run: 2 (#12473 as written; resolves during the parser's `src` append; counted in Common Crawl markup only) and 4/5 (any add mutes; argued, not run).
+  - Not run: 2 (#12473 as written; mode 3 without the parser, clone and `play()` hooks) and 4/5 (any add mutes; argued, not run).
 - Denominator: HTTP Archive 2026-11-01, desktop, root pages, rank ≤ 1M (646,703 pages, `queries/denominator.csv`).
 - Hits: script or HTML bodies that set or remove the attribute (`queries/hits.sql`; 46,934 pages).
 - Sample: 2,888 pages, seed 12473, 500 per rank bucket, all pages in smaller buckets (`crawl/sample.jsonl`).
@@ -74,7 +74,7 @@ HTTP Archive 2026-11-01 crawl, `crawl.requests`, desktop, root pages, rank ≤ 1
 | Root pages ranked ≤ 1M | 646,703 |
 | With a body matching the regex | 46,934 (7.3%) |
 
-Common Crawl CC-MAIN-2026-39, 12 WARCs from the local seeded pick (`~/git/commoncrawl/cc-data`), 255,716 HTML responses (all crawled URLs, not only root pages), parsed with `cc_markup.py` (`crawl/cc_markup.json`): 2,230 pages have a `<video>` or `<audio>` with `muted` in markup; 446 of them have `src` before `muted` and no `<source>`, 351 of those with `autoplay`. That's what mode 2 gets wrong.
+Common Crawl CC-MAIN-2026-39, 12 WARCs from the local seeded pick (`~/git/commoncrawl/cc-data`), 255,716 HTML responses (all crawled URLs, not only root pages), parsed with `cc_markup.py` (`crawl/cc_markup.json`): 2,230 pages have a `<video>` or `<audio>` with `muted` in markup; 446 of them have `src` before `muted` and no `<source>`, 351 of those with `autoplay`. This was counted for a misreading of #12473 (see Options); no option measured here depends on markup attribute order.
 
 ## 2. Live comparison on a sample
 
