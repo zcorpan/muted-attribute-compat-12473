@@ -305,13 +305,12 @@ def worker(c):
                 finally:
                     driver.switch_to.default_content()
             rec['frames'] = frames
-            if job['shot']:
-                # The top 4000px, like harness.py.
-                img = Image.open(io.BytesIO(driver.get_full_page_screenshot_as_png()))
-                img.crop((0, 0, img.width, min(img.height, 4000))).save(job['shot'])
-                rec['shot'] = job['shot']
             if hasattr(change, 'steps'):
                 change.steps(driver, rec, c)
+            if job['shot']:
+                # The viewport after change.steps() (the state after the play clicks).
+                driver.save_screenshot(job['shot'])
+                rec['shot'] = job['shot']
         except Exception as e:
             rec['error'] = harness.clip(harness.scrub((str(e).splitlines() or [type(e).__name__])[0]), 300)
             if DEAD.search(str(e)):

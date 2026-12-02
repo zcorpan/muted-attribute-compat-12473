@@ -21,10 +21,12 @@ a = ap.parse_args()
 labels = [tuple(x.split('=', 1)) for x in a.labels]
 os.makedirs(a.outdir, exist_ok=True)
 out_path = os.path.join(a.outdir, 'results.jsonl')
+# Output lines are keyed by sample idx (no page URLs: those are crawl data and stay in crawl/).
+rows = [dict(r, idx=i) for i, r in enumerate(map(json.loads, open(a.sample)))]
 done = set()
 if os.path.exists(out_path):
-    done = {json.loads(l)['page'] for l in open(out_path)}
-rows = [dict(r, idx=i) for i, r in enumerate(map(json.loads, open(a.sample)))]
+    done_idx = {json.loads(l)['idx'] for l in open(out_path)}
+    done = {r['page'] for r in rows if r['idx'] in done_idx}
 if a.only:
     keep = {l.strip() for l in open(a.only) if l.strip()}
     rows = [r for r in rows if r['page'] in keep]
@@ -62,7 +64,7 @@ def slot(n):
                     rec = sessions[setup].visit(r['page'], wait=3000)
                 visits[name] = harness.scrub_record(rec)
             builds_now = {s: f'{x.version} ({x.build})' for s, x in sessions.items()}
-            line = {'idx': r['idx'], 'builds': builds_now, 'page': r['page'], 'rank': r.get('rank'), 'stratum': r.get('stratum'),
+            line = {'idx': r['idx'], 'builds': builds_now, 'rank': r.get('rank'), 'stratum': r.get('stratum'),
                     'order': [name for name, _ in order], 'visits': visits}
             with lock:
                 with open(out_path, 'a') as f:

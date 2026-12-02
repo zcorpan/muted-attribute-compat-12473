@@ -1,0 +1,8 @@
+A2 {'fewer play rejected': 5, 'pages': 119, 'more play rejected': 2, 'gained sound': 1, 'lost sound': 1, 'error': 1, 'muted differs': 1}
+m1 {'muted differs': 111, 'pages': 119, 'fewer play rejected': 1, 'more play rejected': 2, 'lost sound': 1, 'error': 1, 'gained sound': 4}
+m3 {'pages': 119, 'more play rejected': 2, 'muted differs': 5, 'error': 1, 'gained sound': 4}
+1118 1000000 {"m1": {"lost sound": true, "muted differs": true}, "m3": {}} noise {"A2": {}}
+1779 5000 {"m1": {"gained sound": true, "muted differs": true}, "m3": {"gained sound": true}} noise {"A2": {}}
+1873 5000 {"m1": {"gained sound": true, "muted differs": true, "more play rejected": true}, "m3": {"gained sound": true, "muted differs": true, "more play rejected": true}} noise {"A2": {"more play rejected": true}}
+2090 50000 {"m1": {"gained sound": true, "muted differs": true}, "m3": {"gained sound": true}} noise {"A2": {}}
+2723 500000 {"m1": {"gained sound": true, "muted differs": true}, "m3": {"gained sound": true}} noise {"A2": {}}

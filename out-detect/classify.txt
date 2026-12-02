@@ -1,0 +1,9 @@
+2888 pages; errors: 31
+add-detached  never used             changes=  114 pages=   56  top scripts: njav.com/assets/js/app.js (35); imasdk.googleapis.com/formats/outstream/versioned/prod2/outstream_web_client_20261102_RC00/outstream.min.js (10); cdn.ampproject.org/v0/amp-story-V.mjs (10)
+add-detached  no playback seen       changes=  100 pages=   44  top scripts: cdn.taboola.com/libtrc/meredith-network/loader.js (30); cdne-static.youjizz.com/app/1/js/footerScripts-H.js (22); vpaid.vidoomy.com/player/vidoomy-playerV-t1.js (21)
+add-detached  plays                  changes=   46 pages=   21  top scripts: a.pemsrv.com/ad-provider.js (23); gstatic.com/_/mss/boq-makersuite/_/js/k=boq-makersuite.MakerSuite.en_US.MKGqYokS52I.2018.O/am=Acg1AAIHDgE/d=1/excm=_b/ed (7); a.realsrv.com/ad-provider.js (3)
+add-detached  superseded by .muted   changes=   38 pages=   25  top scripts: cdn.ampproject.org/v0/amp-story-V.mjs (8); vpaid.vidoomy.com/player/vidoomy-playerV.js (5); apps-scripts.tiendanube.com/clipshop/videoshop-widget/40.js (5)
+add-live      no playback seen       changes=   84 pages=   31  top scripts: tagdelivery.visumo.io/video.js (15); static.orangenews.hk/static/orange/js/vue.min.js (10); cdn.flowplayer.com/releases/native/3/stable/embed/flowplayer.min.js (9)
+add-live      plays                  changes=   45 pages=   35  top scripts: gstatic.com/_/mss/boq-makersuite/_/js/k=boq-makersuite.MakerSuite.en_US.MKGqYokS52I.2018.O/ck=boq-makersuite.MakerSuite. (7); static.vidgyor.com/player/v12/js/video.min.js (6); player.anyclip.com/anyclip-widget/lre-widget/prod/v1/src/lre.js.module.vjs.js (4)
+add-live      superseded by .muted   changes=   31 pages=   25  top scripts: player.gliacloud.com/p/embed/gc-instream-plyr.js (6); web.tv2a.dk/js/VideoLoop.vanilla.H.js (4); cdn.jsdelivr.net/npm/video.js@V/dist/video.min.js (3)
+remove-live   superseded by .muted   changes=    1 pages=    1  top scripts: wgrane.pl/html/player80/player83.js (1)

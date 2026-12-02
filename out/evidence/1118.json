@@ -1,0 +1,1561 @@
+{
+ "idx": 1118,
+ "site": "healthy-metal.com",
+ "visits": {
+  "A": {
+   "sound_after_clicks": [
+    false,
+    true,
+    true
+   ],
+   "events": [
+    {
+     "t": 1921,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 6,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1928,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 7,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1930,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 8,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1931,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 9,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1931,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 10,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1932,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 11,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 3,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 4,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 5,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 6,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 7,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 8,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 9,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1956,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 10,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1957,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 11,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 14192,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 14200,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": true
+     },
+     "frame": ""
+    },
+    {
+     "t": 19829,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 19836,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": true
+     },
+     "frame": ""
+    }
+   ]
+  },
+  "A2": {
+   "sound_after_clicks": [
+    false,
+    true,
+    true
+   ],
+   "events": [
+    {
+     "t": 633,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 6,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 649,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 7,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 650,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 8,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 651,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 9,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 652,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 10,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 652,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 11,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 3,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 4,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 5,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 6,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 7,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 8,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 9,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 10,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 669,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 11,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 12391,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 12399,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": ""
+    },
+    {
+     "t": 18010,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 18016,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": ""
+    }
+   ]
+  },
+  "m1": {
+   "sound_after_clicks": [
+    false,
+    false,
+    false
+   ],
+   "events": [
+    {
+     "t": 1042,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 6,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1046,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 7,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1047,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 8,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1047,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 9,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1048,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 10,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1049,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 11,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 1065,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": true,
+      "attr": true
+     },
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1065,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": true,
+      "attr": true
+     },
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": true,
+      "attr": true
+     },
+     "value": null,
+     "element": 3,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": true,
+      "attr": true
+     },
+     "value": null,
+     "element": 4,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": true,
+      "attr": true
+     },
+     "value": null,
+     "element": 5,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 6,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 7,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 8,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 9,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 10,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 1066,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 11,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 12932,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": true,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 12940,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": true,
+      "ua": true
+     },
+     "frame": ""
+    },
+    {
+     "t": 18572,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": true,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 18578,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": true,
+      "ua": true
+     },
+     "frame": ""
+    }
+   ]
+  },
+  "m3": {
+   "sound_after_clicks": [
+    false,
+    true,
+    true
+   ],
+   "events": [
+    {
+     "t": 783,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 6,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 787,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 7,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 788,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 8,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 788,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 9,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 789,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 10,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 790,
+     "ev": "setmuted",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": false,
+     "element": 11,
+     "state": {
+      "conn": false,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1121:62496"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 3,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 4,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 5,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 6,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 7,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 806,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 8,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 807,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 9,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 807,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 10,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 807,
+     "ev": "attr",
+     "op": "add",
+     "api": "setAttribute",
+     "sync": {
+      "muted": false,
+      "attr": true
+     },
+     "value": null,
+     "element": 11,
+     "state": {
+      "conn": true,
+      "ns": 3,
+      "muted": false,
+      "ua": false
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:29147"
+    },
+    {
+     "t": 12783,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 12789,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 1,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": true
+     },
+     "frame": ""
+    },
+    {
+     "t": 18416,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 18423,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 2,
+      "muted": false,
+      "ua": true
+     },
+     "frame": ""
+    },
+    {
+     "t": 19448,
+     "ev": "play",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": "a3eeb/02365eed-4562-4631-81c1-68ecd4fba06a.min.js:1133:28849"
+    },
+    {
+     "t": 19448,
+     "ev": "event:playing",
+     "op": null,
+     "api": null,
+     "sync": null,
+     "value": null,
+     "element": 2,
+     "state": {
+      "conn": true,
+      "ns": 1,
+      "muted": false,
+      "ua": true
+     },
+     "frame": ""
+    }
+   ]
+  },
+  "recheck_sound": {
+   "C": true,
+   "m1a": false,
+   "m1b": false,
+   "m1c": false,
+   "m3a": true,
+   "m3b": true,
+   "m3c": true,
+   "A": true,
+   "B": true
+  }
+ }
+}

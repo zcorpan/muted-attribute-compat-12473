@@ -72,7 +72,7 @@ with open(os.path.join(outdir, 'classes.jsonl'), 'w') as f:
     for r in rows:
         v = r['visits'].get(label, {})
         items = classify_trace(v.get('trace', []))
-        f.write(json.dumps({'idx': r['idx'], 'page': r['page'], 'rank': r['rank'], 'stratum': r['stratum'],
+        f.write(json.dumps({'idx': r['idx'], 'rank': r['rank'], 'stratum': r['stratum'],
                             'error': v.get('error'), 'items': items}) + '\n')
         seen = set()
         for it in items:
