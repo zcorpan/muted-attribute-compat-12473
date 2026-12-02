@@ -132,4 +132,4 @@ python3 extrapolate.py out/review.csv sample.jsonl <client's total pages> > out/
 
 MIT, see [LICENSE](LICENSE), for the scripts, analysis and text written for this research. Content from the crawl and the live web (`queries/`, `crawl/`, screenshots, page snippets) and third-party code (`vendor/`) belongs to its owners and isn't covered.
 
-<!-- If the repo has patches to a browser (changes to an engine's code), add the line: Patches are under the license of the code they modify. -->
+Patches are under the license of the code they modify. `patches/firefox-muted-modes.patch` is a zero-context diff against mozilla-firefox/firefox db7adbb920ca; apply it with `git apply --unidiff-zero`.
