@@ -2,17 +2,25 @@
 
 [#12389](https://github.com/whatwg/html/pull/12389) made the `muted` content attribute a live fallback: while script hasn't set `.muted`, adding the attribute mutes the element and removing it unmutes it. Firefox shipped that, then gated it to Nightly after [bug 2053586](https://bugzilla.mozilla.org/show_bug.cgi?id=2053586) (mirlo: `setAttribute("muted", "")` then `play()` after the user pressed play, which then played silently). This research measures which replacement model is web compatible. The old text ("when a media element is created with a `muted` attribute") can't simply come back: an element is always created before its attributes are set.
 
+## What this research did
+
+1. Built Firefox with a pref, `dom.media.muted-state.mode`, that switches between modes 0, 1 and 3 below (`patches/firefox-muted-modes.patch`), and checked each mode against Chrome Canary and Safari TP on 18 local test scenarios.
+2. Searched HTTP Archive for desktop root pages ranked ≤ 1M whose scripts or HTML set or remove the `muted` attribute (46,934 pages), and sampled 2,888 of them.
+3. Loaded each sampled page once in Firefox, clicking play controls, and logged every change to a media element's `muted` attribute. That narrowed the sample to the 120 pages where the modes could behave differently.
+4. Loaded those 120 pages in each mode and compared whether the tab played sound. Pages with a difference were loaded 3 more times per mode to rule out noise.
+5. Extrapolated the number of broken pages from the sample to all desktop root pages ranked ≤ 1M.
+
 ## Options
 
-| Mode | Rule | `createElement` + `setAttribute` + append | `setAttribute` on a connected element | `removeAttribute` from a muted element | Run |
+| Mode | Rule | `createElement` + `setAttribute` + append | `setAttribute` on a connected element | `removeAttribute` from a muted element | Tested on live pages (output label) |
 |---|---|---|---|---|---|
-| 0 release | The parser (after appending a token's attributes) and cloning set the muted state from the attribute. Chrome and Firefox release. | unmuted | no effect | no effect | A, A2 |
-| 1 nightly | Live fallback while the muted state is "default" (spec `main`, Firefox Nightly). | muted | mutes | unmutes, without the autoplay check | m1 |
-| 3 once | Resolve the state from the attribute once, at the first of: parser or clone (attribute present), connection, resource selection after the stable state, `play()` before the allowed-to-play check. Refined #12473; close to WebKit. | muted | no effect once resolved | no effect | m3 |
-| 2 connect | #12473 as written (43d7b65c): resolves on connection and in resource selection after the stable state. Mode 3 without the parser, clone and `play()` hooks. | muted | no effect once resolved | no effect | not run |
-| 4/5 always | Any add sets the state to true (5: and removal sets false), overriding a script-set `.muted`. | muted | mutes, even after `.muted = false` | 5: unmutes | not run |
+| 0 release | The parser (after appending a token's attributes) and cloning set the muted state from the attribute. Chrome and Firefox release. | unmuted | no effect | no effect | yes (A, A2) |
+| 1 nightly | Live fallback while the muted state is "default" (spec `main`, Firefox Nightly). | muted | mutes | unmutes, without the autoplay check | yes (m1) |
+| 3 once | Resolve the state from the attribute once, at the first of: parser or clone (attribute present), connection, resource selection after the stable state, `play()` before the allowed-to-play check. Refined #12473; close to WebKit. | muted | no effect once resolved | no effect | yes (m3) |
+| 2 connect | #12473 as written (43d7b65c): resolves on connection and in resource selection after the stable state. Mode 3 without the parser, clone and `play()` hooks. | muted | no effect once resolved | no effect | no |
+| 4/5 always | Any add sets the state to true (5: and removal sets false), overriding a script-set `.muted`. | muted | mutes, even after `.muted = false` | 5: unmutes | no |
 
-A and A2 load each page in mode 0 twice; their differences are page noise. Mode 2 differs from mode 3 only where an element with the attribute is parsed or cloned and the attribute is removed before insertion (mode 2 unmutes; modes 0 and 3 don't), or is played before it's connected or loading (mode 2 checks autoplay as unmuted). It wasn't run separately. An earlier reading of #12473 had it resolve when the parser appends `src`, before `muted`; the PR's resolve step runs after the stable state, so markup attribute order doesn't matter. The Common Crawl count below was made for that reading. Modes 4 and 5 mute mirlo just like mode 1 and additionally override script's choice, so they can only break more than mode 1; not run.
+The output labels name each mode's loads in `out-compare/` and the other output directories. A and A2 are two loads of each page in mode 0, so differences between them are page noise. Mode 2 differs from mode 3 only where an element with the attribute is parsed or cloned and the attribute is removed before insertion (mode 2 unmutes; modes 0 and 3 don't), or is played before it's connected or loading (mode 2 checks autoplay as unmuted). It wasn't tested separately. An earlier reading of #12473 had it resolve when the parser appends `src`, before `muted`; the PR's resolve step runs after the stable state, so markup attribute order doesn't matter. The Common Crawl count below was made for that reading. Modes 4 and 5 mute mirlo just like mode 1 and additionally override script's choice, so they can only break more than mode 1; not tested.
 
 ## Summary
 
@@ -35,11 +43,11 @@ So mode 0 and mode 3 both fix the compat issue. Mode 3 keeps the behavior the in
 ## Scope
 
 - Question: which spec model for the `muted` content attribute avoids the breakage that #12389's live fallback causes (whatwg/html#12473, bug 2053586).
-- Options compared in browser runs (Firefox prototype build, `dom.media.muted-state.mode`):
+- Options compared on live pages (Firefox prototype build, `dom.media.muted-state.mode`):
   - 0 release: the attribute counts only when the parser creates the element or when cloning (Chrome and Firefox release).
   - 1 nightly: live fallback while the muted state is "default" (spec `main`, Firefox Nightly).
   - 3 once: resolve the muted state from the attribute once, at the parser and clone hooks, on connection, in resource selection after the stable state, and in `play()` (close to WebKit).
-  - Not run: 2 (#12473 as written; mode 3 without the parser, clone and `play()` hooks) and 4/5 (any add mutes; argued, not run).
+  - Not tested: 2 (#12473 as written; mode 3 without the parser, clone and `play()` hooks) and 4/5 (any add mutes; ruled out by reasoning).
 - Denominator: HTTP Archive 2026-11-01, desktop, root pages, rank ≤ 1M (646,703 pages, `queries/denominator.csv`).
 - Hits: script or HTML bodies that set or remove the attribute (`queries/hits.sql`; 46,934 pages).
 - Sample: 2,888 pages, seed 12473, 500 per rank bucket, all pages in smaller buckets (`crawl/sample.jsonl`).
@@ -122,7 +130,7 @@ All on the 2026-11-01 crawl, run on 2026-12-02:
 
 ## Reproduce
 
-This run was done with version 0.41.0 (d04c5ca) of the [`httparchive` skill](https://github.com/zcorpan-ai/web-platform-skills/blob/main/docs/httparchive.md). The steps below are standalone and rerun the same analysis without the skill.
+This research was done with version 0.41.0 (d04c5ca) of the [`httparchive` skill](https://github.com/zcorpan-ai/web-platform-skills/blob/main/docs/httparchive.md). The steps below are standalone and rerun the same analysis without the skill.
 
 ```sh
 bq query --use_legacy_sql=false --format=json --max_rows=1000000 < queries/hits.sql > queries/hits.jsonl  # pages in queries/hits.csv
